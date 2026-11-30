@@ -1,0 +1,73 @@
+
+# ==========================================
+# Operation Network Investigator
+# Git Ignore Configuration
+# ==========================================
+
+# Raw network capture files
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+
+# Compressed evidence archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Potentially malicious extracted files
+*.exe
+*.dll
+*.bin
+*.msi
+*.scr
+*.bat
+*.vbs
+*.js
+*.ps1
+
+# Quarantined and extracted evidence
+quarantine/
+malware/
+extracted-files/
+raw-evidence/
+
+# Sensitive information
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# Private investigation notes
+private/
+private-notes/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.log
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Python artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS system files
+.DS_Store
